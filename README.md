@@ -1,3 +1,4 @@
+<<<<<<< HEAD
  Our goal is to provide the code-based visualization and exercises to understand the mathematics behind each of lectures in **Statiscal Learning EE2102575** by *Suwichaya Suwanwimolkul*.
 
 
@@ -83,3 +84,7 @@ The coding scripts & excercises are
       - Making analysis of the results and evaluation such as confusion matrix, precision-recall, etc. 
       
       - Then use the results to answers the questions (example questions are provided in the Midtermexample_year2025.pdf). 
+=======
+# Stat
+yes
+>>>>>>> fada76138e8727713aaa6d65772e4caef856f6a8
